@@ -1,0 +1,13 @@
+appname=lastcast
+version=1.0.0
+display_name=Lastcast
+desc=自托管播客 / 视频 / 文字 RSS 管理器：流式播放、TTS 朗读、有声书下载、gPodder 同步、多用户。基于 Docker 完整版镜像。
+source=thirdparty
+platform=all
+maintainer=statou666
+maintainer_url=https://github.com/statou666/lastcast
+desktop_uidir=ui
+desktop_applaunchname=lastcast.main
+service_port=8563
+checkport=true
+ctl_stop=true

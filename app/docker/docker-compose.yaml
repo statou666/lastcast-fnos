@@ -1,0 +1,14 @@
+services:
+  lastcast:
+    image: ghcr.io/statou666/lastcast:latest
+    container_name: lastcast-web
+    restart: unless-stopped
+    ports:
+      - "${TRIM_SERVICE_PORT}:8563"
+    volumes:
+      - lastcast-data:/data
+    environment:
+      - TZ=${TRIM_SYS_TIMEZONE:-Asia/Shanghai}
+
+volumes:
+  lastcast-data:

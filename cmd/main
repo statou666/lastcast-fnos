@@ -1,0 +1,27 @@
+#!/bin/bash
+# Lastcast fnOS app: start/stop are handled by fnOS via the Docker project;
+# status checks the representative container.
+CONTAINER_NAME="lastcast-web"
+
+is_running() {
+  docker inspect "$CONTAINER_NAME" 2>/dev/null | grep -q '"Status": "running"'
+}
+
+case "$1" in
+  start)
+    exit 0
+    ;;
+  stop)
+    exit 0
+    ;;
+  status)
+    if is_running; then
+      exit 0
+    fi
+    exit 3
+    ;;
+  *)
+    echo "Unknown command: $1" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+    ;;
+esac

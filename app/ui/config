@@ -1,0 +1,13 @@
+{
+  ".url": {
+    "lastcast.main": {
+      "title": "Lastcast",
+      "icon": "images/icon_{0}.png",
+      "type": "iframe",
+      "protocol": "http",
+      "port": "8563",
+      "url": "/",
+      "allUsers": true
+    }
+  }
+}
